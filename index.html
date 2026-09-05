@@ -1,0 +1,75 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header><h1>Tic-Tac-Toe</h1></header>
+
+    <main>
+        <section id="head">
+            <div id="represent">
+                <span id="x-represent">X</span>
+                <span id="o-represent">O</span>
+            </div>
+
+            <div id="turn-indicator">X TURN</div>
+
+            <button id="refresh">⟳</button>
+        </section>
+
+        <section id="game">
+            <div id="game-board">
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+                <button class="cell"></button>
+            </div>
+        </section>
+
+        <section id="result">
+            <div id="score-container">
+
+                <div id="x-wins" class="score">
+                    <h3 id="x">X</h3>
+                    <p id="x-score-count">0</p>
+                </div>
+
+                <div id="draw-container" class="score">
+                    <h3 id="draw">DRAW</h3>
+                    <p id="draw-count">0</p>
+                </div>
+
+                <div id="o-wins" class="score">
+                    <h3 id="O">O</h3>
+                    <p id="o-score-count">0</p>
+                </div>
+
+            </div>
+        </section>
+
+        <div id="winner-board">
+            <p id="result-title">YOU WON!</p>
+            <p id="winner-msg"></p>
+
+            <div id="after-win-options">
+                <button id="quit" class="options">QUIT</button>
+                <button id="next-round" class="options">NEXT ROUND</button>
+            </div>
+        </div>
+    </main>
+
+    <footer></footer>
+</body>
+</html>
+```
